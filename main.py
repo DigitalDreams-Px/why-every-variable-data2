@@ -1,5 +1,8 @@
 import os
 
+# Writes the one-liner to entry.txt in MAKEFUN_OUTPUT_DIR (default /output).
+# Output is deterministic: the same line on every run.
+
 
 def main():
     line = (
